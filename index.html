@@ -256,28 +256,28 @@ footer .disclaimer{color:#9aa79f;}
     <div class="weather-card" id="weatherCard">
       <div class="weather-head">
         <span class="weather-title">🌤 本周天气适合指数</span>
-        <span class="weather-index">前段 <b>68</b> · 后段 <b>67</b>/100</span>
+        <span class="weather-index">前段 <b>64</b> · 后段 <b>59</b>/100</span>
         <button class="weather-toggle" type="button" aria-expanded="false">点击展开天气详情</button>
       </div>
       <div class="weather-split">
         <div class="weather-slot rain">
-          <span class="slot-t">🌧 12/12–12/14（13–22℃）有雨，降水概率约82%</span>
+          <span class="slot-t">🌧 12/15–12/17（10–20℃）有雨，降水概率约82%</span>
           出门带伞，雨中活动选室内展/市集更稳妥
         </div>
         <div class="weather-slot sun">
-          <span class="slot-t">🌧 12/15–12/17（12–19℃）有雨，降水概率约70%</span>
+          <span class="slot-t">🌧 12/18–12/20（6–20℃）有雨，降水概率约94%</span>
           出门带伞，雨中活动选室内展/市集更稳妥
         </div>
       </div>
       <div class="weather-bar">
         <div class="weather-bar-label"><span>晴好适宜度</span><span id="weatherBarText">前段较低 · 后段高</span></div>
         <div class="weather-bar-track">
-          <div class="weather-bar-seg rain" style="width:50%;"></div>
-          <div class="weather-bar-seg sun" style="width:50%;"></div>
+          <div class="weather-bar-seg rain" style="width:59%;"></div>
+          <div class="weather-bar-seg sun" style="width:41%;"></div>
         </div>
       </div>
       <div class="weather-tip">前段有雨室内优先 → 后段晴好户外最佳</div>
-      <div class="weather-detail" id="weatherDetail">12/12 小毛毛雨 14–21℃（降水概率57%）；12/13 毛毛雨 17–22℃（降水概率82%）；12/14 小毛毛雨 13–21℃（降水概率11%）。<br>12/15 毛毛雨 12–19℃（降水概率35%）；12/16 阵雨 12–18℃（降水概率70%）；12/17 小毛毛雨 12–16℃（降水概率53%）。<br>前段有雨优先安排展览/电影/市集等室内活动，后段转晴后适合户外出行。</div>
+      <div class="weather-detail" id="weatherDetail">12/15 小毛毛雨 10–20℃（降水概率12%）；12/16 小阵雨 11–18℃（降水概率82%）；12/17 阵雨 10–14℃（降水概率82%）。<br>12/18 小毛毛雨 14–20℃（降水概率46%）；12/19 小阵雨 7–18℃（降水概率94%）；12/20 多云 6–12℃（降水概率59%）。<br>前段有雨优先安排展览/电影/市集等室内活动，后段转晴后适合户外出行。</div>
     </div>
 
     <section class="hot-section" aria-label="各标签热门推荐">
@@ -443,7 +443,7 @@ const HOT_TOPIC = [
 
 /* ================= 状态 ================= */
 // 内容更新时间（定时任务每次生成时自动更新为当天日期）
-const UPDATED = '2026-12-11';
+const UPDATED = '2026-12-14';
 const TODAY = new Date();
 const fmt = d => d.toISOString().slice(0,10);
 let timeDays = 14;
